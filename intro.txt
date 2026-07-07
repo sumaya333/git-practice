@@ -2,3 +2,6 @@ Name: Shaik Sumaya Kowsar
 
 Fun Fact:
 I enjoy learning Java and building web applications.
+
+Second Fact:
+I like solving coding problems.
